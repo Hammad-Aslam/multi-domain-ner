@@ -1,0 +1,27 @@
+# Models (too large for GitHub)
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+
+# Node
+frontend/ner-ui/node_modules/
+frontend/ner-ui/.next/
+
+# MLflow
+mlruns/
+
+# Data
+data/raw/
+data/processed/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+Desktop.ini
